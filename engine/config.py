@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent

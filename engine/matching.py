@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from . import config
 from .normalize import parse_invoice_ref, similarity, text, to_float
 

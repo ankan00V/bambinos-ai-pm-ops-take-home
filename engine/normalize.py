@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 import re
 from datetime import datetime
 from difflib import SequenceMatcher

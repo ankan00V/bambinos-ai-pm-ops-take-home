@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from .normalize import format_date, format_hours, format_money, text
 from .reason_codes import CODES
 from .rules import AUTO, PROCESSED

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 from . import config
 from .matching import resolve_invoice
 from .normalize import email_score, format_date, format_hours, format_money, phone_country, phone_score, text, to_float, to_int

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 CODES = {
     "R00": {
         "label": "Ready for auto approval",
